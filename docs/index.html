@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {box-sizing: border-box}
+
+/* Set height of body and the document to 100% */
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: Arial;
+}
+.headerlink {
+  border: 5px outset blue;
+  background-color: lightgreen;    
+  text-align: center;
+}
+  
+.tablink {
+  background-color: #555;
+  color: white;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  font-size: 17px;
+  width: 25%;
+}
+
+.tablink:hover {
+  background-color: #777;
+}
+
+/* Style the tab content (and add height:100% for full page content) */
+.tabcontent {
+  color: Black;
+  display: none;
+  padding: 100px 20px;
+}
+
+/* The grid: Four equal columns that floats next to each other */
+.column {
+  float: left;
+  max-height: 150px;
+  max-width: 150px;
+  padding: 2px;
+    overflow: hidden;
+}
+
+/* Style the images inside the grid */
+.column img {
+  opacity: 0.8; 
+  cursor: pointer; 
+}
+
+.column img:hover {
+  opacity: 1;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* The expanding image container */
+.container {
+  position: relative;
+  display: none;
+}
+
+/* Expanding image text */
+#imgtext {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  color: white;
+  font-size: 30px;
+}
+  #imgtext2 {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  color: white;
+  font-size: 30px;
+}
+
+/* Closable button inside the expanded image */
+.closebtn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  color: white;
+  font-size: 35px;
+  cursor: pointer;
+}
+
+  
+  
+#Home {background-color: lightblue;}
+#School {background-color: lightblue;}
+#Legacy {background-color: lightblue;}
+#Contact {background-color: lightblue;}
+</style>
+</head>
+<body onLoad="myFirstImage();">
+ <div class="headerlink">
+    <h1>Merit-30</h1>
+    <h3>Free EAMCET/IIT Coaching Center for government school(ZPHS) meritorious students</h3>
+ </div>
+  
+  <button class="tablink" onclick="openPage('Home', this, 'lightblue')" id="defaultOpen"><b>Home</b></button>
+  <button class="tablink" onclick="openPage('School', this, 'lightblue')"><b>Background</b></button>
+  <button class="tablink" onclick="openPage('Legacy', this, 'lightblue')"><b>Photo-Gallery</b></button>
+  <button class="tablink" onclick="openPage('Contact', this, 'lightblue')"><b>ContactUs</b></button>
+
+<div id="Home" class="tabcontent">
+ <h1> Mission Statement:</h1>
+  <b>“Education for all is the highest form of service.”</b>
+  Zilla Parishad High Schools (ZPHS) are an ocean of untapped talent. Yet, thousands of deserving students lack access to the guidance, opportunities and quality coaching needed to realise their potential.
+
+Merit-30 is committed to identifying and nurturing this hidden talent by providing free, high-quality coaching to meritorious students from government schools,
+  enabling them to excel in competitive examinations such as EAPCET and IIT-JEE and secure admission to premier institutions.
+
+Our mission goes beyond the success of 30 students. By demonstrating what is possible through focused guidance and opportunity, we aspire to inspire thousands of other students across government schools to dream bigger and pursue excellence. 
+
+ <b> Merit-30 aims to be a catalyst for change – developing a proven, scalable model that other NGOs and social organisations can adopt and replicate, multiplying its impact across the vast ocean of talent in government schools.
+ </b>
+  
+Our ultimate goal is to transform not just individual students, but families and communities, creating a generation of educated, empowered and self-reliant citizens.
+  
+
+  <h1>Empowering ZPHS Students: Transforming Lives through Free Engineering Coaching:</h1> 
+By selecting meritorious students from multiple Zilla Parishad High Schools (ZPHS) and providing free coaching for EAPCET/IIT, 
+  we aim to achieve the following goals:
+ <ol>
+  <li><b>Achieving strong EAPCET/IIT ranks</b>: By helping students secure high ranks, we will uplift the BPL families of these children, transforming their lives from being dependent on government subsidies to becoming dignified, tax-paying citizens. 
+  </li>
+   <li><b> Inspiring other students from ZPHS to pursue EAPCET/IIT: </b>
+   Currently, the number of students from ZPHS who achieve EAPCET/IIT ranks is extremely low. By demonstrating success through our selected students, we aim to motivate a larger group of students to participate in the exams, creating a ripple effect that encourages many others in ZPHS schools to aspire for higher education and better opportunities. 
+   </li>
+ </ol>
+  
+  <h1>Activities:</h1>  
+   Currently, Merit-30 runs two initiatives under its free EAPCET/IIT coaching program and plans to introduce a third in the April-2025 :
+  <ol>
+<li><b>Free EAPCET/IIT Coaching for 9th and 10th Grades:  </b>  Merit-30 provides free coaching for 9th and 10th-grade students after school hours (5:30 PM to 7:30 PM). Around 60 students from five Zilla Parishad High Schools (ZPHS) are currently benefiting from these sessions.: 
+   <ul>
+     <li> Nizampet ZPHS school( distance=1.8km): <a href="https://www.google.com/maps/dir/ZPHS+School,+Nizampet+Road,+Vasanth+Nagar+Colony,+Nizampet,+Hyderabad,+Telangana/17.511784,78.371437/@17.5138006,78.3740111,16z/data=!4m14!4m13!1m10!1m1!1s0x3bcb8dfeb10cca7f:0x52398ca658e1a47c!2m2!1d78.3789382!2d17.5197532!3m4!1m2!1d78.3768348!2d17.5166253!3s0x3bcb8df8e9fa80df:0x6e459d0e51fe5871!1m0!3e0"> Nizampet ZPHS to Center.</a>
+      <li> Hydernagar ZPHS school( distance=3km):   <a href="https://www.google.com/maps/dir/Z.P.+High+School+Hydernagar,+13b,+Nizampet+Rd,+Survey+37,+Hyder+Nagar,+Nagarjuna+Homes,+Kukatpally,+Hyderabad,+Telangana+500072/17.5117778,78.3714444/@17.5070222,78.3756015,16z/data=!3m1!4b1!4m9!4m8!1m5!1m1!1s0x3bcb91f7230679a7:0xae6c95a49f96cdf1!2m2!1d78.3887419!2d17.5014896!1m0!3e0"> Hydernagar ZPHS to Center.</a>
+      <li> Bachpally ZPHS school ( distance=5.6km) <a href="https://www.google.com/maps/dir/17.5118545,78.3714682/Zilla+Parishad+High+School,+Miyapur+Road,+Bachupally,+Hyderabad,+Telangana/@17.5142135,78.3538238,14z/data=!4m10!4m9!1m0!1m5!1m1!1s0x3bcb8dc1a9ee9493:0x674fe9cbe571e528!2m2!1d78.3647102!2d17.5402222!3e0!5i2?entry=ttu">Bachupally ZPHS school to center</a></li>
+        <li>
+       Shamshiguda ZPHS school (distance=4.7km) <a href="https://www.google.com/maps/dir/17.5118545,78.3714682/GC44%2B247+Zphs+Shamshiguda,+medchal,+Shamshiguda,+Kukatpally,+Hyderabad,+Telangana+500072/@17.5048433,78.3926622,16z/data=!4m9!4m8!1m0!1m5!1m1!1s0x3bcb91dd4e466a43:0xe257cda93f0708d3!2m2!1d78.405289!2d17.5050413!3e0?entry=ttu"> Shamsiguda ZPHS school </a>
+     </li>
+     <li>
+       Miyapur ZPHS school:(distance=4.3km) <a href="https://www.google.com/maps/dir/17.497135,78.3575191/17.5117778,78.3714444/@17.5009421,78.3536507,16z/data=!4m2!4m1!3e0?entry=ttu"> Miyapur ZPHS school </a>
+     </li>
+          <li>
+       BheeramGuda ZPHS school:(distance=12.3km) <a href="https://www.google.com/maps/dir/Merit30,+784,+Road+No.+29B,+Huda+Complex,+Mayuri+Nagar,+Miyapur,+Hyderabad,+Telangana+500049/Zilla+Parishad+High+School,+ZPHS+High+School,+Ameenpur-Beeramguda+Rd,+Beeramguda,+Ramachandrapuram,+Hyderabad,+Telangana+502032/@17.5144916,78.3212581,8046m/data=!3m2!1e3!4b1!4m14!4m13!1m5!1m1!1s0x3bcb9307719a80a5:0x68d3e076d4e084d4!2m2!1d78.3714248!2d17.511683!1m5!1m1!1s0x3bcb8d5040fac735:0xb88f97a09a38b3e3!2m2!1d78.3029283!2d17.520511!3e0?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D"> BheeramGuda ZPHS school </a>
+     </li>
+   </ul>
+</li>
+  <li>
+  <b> Free Boys Hostel for IIT Batch: </b> We currently offer hostel facilities to a select group of boys from the 9th and 10th-grade IIT batch. In the future, this support may be expanded to include students in 11th and 12th grades.    
+  </li>
+<li>
+ <b>Full-Time Free Junior College for 11th and 12th Grades with Integrated EAPCET/IIT Coaching:</b> 
+ Beginning in the academic year 2025-26(April-2025), we will establish a full-time free junior college for 11th and 12th grades, featuring integrated coaching for EAPCET/IIT exams. Currently, we are coaching two batches of 10th-grade students for  EAPCET/IIT, who will advance to the junior college program in 11th grade next year.
+  
+</li>
+
+  </ol>
+
+  
+
+  
+  
+</div>
+  
+<div id="Eng" class="tabcontent">
+  
+</div>
+
+ <div id="School" class="tabcontent">
+
+ <h2> Background</h2>
+
+ <b> Founder:</b>  Merit-30 is a non-governmental organization founded in 2002 by IIT alumnus <a href="https://www.linkedin.com/in/naredula-janardhana-reddy-2232b97/? 
+  originalSubdomain=in">Janardhana Reddy Naredula.</a>. Dedicated to empowering children from below-poverty-line (BPL) families through education, 
+   the organization has continuously evolved to enhance its impact. The following is a brief overview of its inspiring journey.
+   
+   <h3>Phases of Growth of Merit-30(NGO):</h3>
+  <ol>
+<li><b>Phase-1 (2002-2008, Kurnool): Orphan center:</b> Supported orphan children with shelter, food, and education.
+</li>
+<li><b>Phase-2 (2008-2022, Bangalore): Financial Support:</b> Extended financial support to government school students and provided tuition fees.
+</li>
+<li><b>Phase-3 (2022-Present, Hyderabad): Merit-30: Free EAMCET/IIT coaching: </b> Launched free EAMCET/IIT coaching center for ZPHS schools.
+</li>
+  </ol>
+   
+    <h3> Evolution of Our Services Over the Years:</h3> 
+
+
+   Over the years, the Merit-30 service model has evolved and grown through experience from various projects,
+   continually refining its approach to maximize impact. Initially, the NGO focused solely on providing education, food, and shelter, which limited its reach to a small number of children. Recently, the model has been transformed to act as a catalyst—focusing on offering free coaching to a larger number of government school students.
+   This new approach strengthens government schools and extends meaningful support to a broader section of children from below-poverty-line (BPL) families.
+  
+</div>
+
+ <div id="Legacy" class="tabcontent">
+
+<h2>From 2022-current:(Hyderabad) </h2>
+<table border=1 cellspacing=0 cellpadding=0 >
+<tr ><td  valign=top >
+   
+<!-- The four columns -->
+<div class="row">
+  <div class="column">
+   
+    <img src="merit30-group2.jpg" alt="2023-EAMCET-batch" style="width:100%" onclick="myFunction(this);">
+      <script type="text/javascript">
+        myFirstImage("merit30-group2.jpg");
+     </script>
+  </div>
+  </div>
+  <div class="row">
+  <div class="column">
+    <img src="M2-23-IIT_lunch3_new.jpeg" alt="2024-IIT-batch Hostel" style="width:100%" onclick="myFunction(this);">
+  </div>
+  </div>
+  <div class="row">
+  <div class="column">
+    <img src="M2-23-IIT-lunch2_new.jpeg" alt="2024-IIT-batch Hostel" style="width:100%" onclick="myFunction(this);">
+  </div>
+  </div>
+  <div class="row">
+  <div class="column">
+    <img src="Merit_building_new.jpeg" alt="Merit30 building hyderabad" style="width:100%" onclick="myFunction(this);">
+  </div>
+    </div>
+  <div class="row">
+  <div class="column">
+    <img src="classroom-1.jpg" alt="class room-1" style="width:100%" onclick="myFunction(this);">
+  </div>
+    </div>
+  <div class="row">
+  <div class="column">
+    <img src="classroom-2.jpg" alt="class room-2" style="width:100%" onclick="myFunction(this);">
+  </div>
+</div>
+</td>
+   <td> 
+  <div class="container">
+  <span onclick="this.parentElement.style.display='none'" class="closebtn">&times;</span>
+  <img id="expandedImg" src="merit30-group2.jpg" style="width:100%">
+  <div id="imgtext"></div>
+</div>
+      <script>
+        myFirstImage("merit30-group2.jpg");
+     </script>
+   </td>      
+ </tr >
+ </table>
+   
+<h2>OUR LEGACY TOWARDS SOCIAL SERVICE in Kurnool(A.P): 2002-2008 </h2>
+<table border=1 cellspacing=0 cellpadding=0 >
+<tr ><td  valign=top >
+  
+<div class="row">
+    <div class="column">
+    <img src="image008.jpg" alt="Kurnool Hostel" style="width:100%" onclick="myFunction2(this);">
+  </div>
+  </div>
+  <div class="row">
+  <div class="column">
+    <img src="image009.jpg" alt="Kurnool Hostel" style="width:100%" onclick="myFunction2(this);">
+   </div>
+  </div>
+  <div class="row">
+  <div class="column">
+    <img src="image010.jpg" alt="Kurnool Hostel" style="width:100%" onclick="myFunction2(this);">
+  </div>
+</div>
+    <div class="row">
+  <div class="column">
+    <img src="image012.png" alt="Kurnool Hostel" style="width:100%" onclick="myFunction2(this);">
+  </div>
+</div>
+    <div class="row">
+  <div class="column">
+    <img src="image013.jpg" alt="Kurnool Hostel" style="width:100%" onclick="myFunction2(this);">
+  </div>
+</div>
+  
+   </td><td>    
+  <div class="container">
+  <span onclick="this.parentElement.style.display='none'" class="closebtn">&times;</span>
+  <img id="expandedImg2" style="width:100%">
+  <div id="imgtext2"></div>
+  </div>
+
+  </td>      
+ </tr >
+ </table>
+   </div>
+<div id="Contact" class="tabcontent">
+    
+  <p> <b>MERIT-30</b> </p>
+  
+  <p>     E-Mail: teja.foundation@gmail.com </p>
+  <p>     Mobile: 9663847082 </p>
+  <p>     Address: H.No: 784-MIG, Mayuri Nagar, Miyapur, Hyderabad-500049  </p>
+  <p>  <a href="https://www.google.com/maps?q=17.511784,78.371437"> Map Location </a> </p>
+</div>
+
+<script>
+  function myFunction(imgs) {
+  var expandImg = document.getElementById("expandedImg");
+  var imgText = document.getElementById("imgtext");
+  expandImg.src = imgs.src;
+  imgText.innerHTML = imgs.alt;
+  expandImg.parentElement.style.display = "block";
+}
+    function myFirstImage() {
+  var expandImg = document.getElementById("expandedImg");
+  var imgText = document.getElementById("imgtext");
+  expandImg.src = "merit30-group2.jpg" ;
+  imgText.innerHTML = "2023-EAMCET-batch";
+  expandImg.parentElement.style.display = "block";
+
+        var expandImg = document.getElementById("expandedImg2");
+  var imgText = document.getElementById("imgtext2");
+  expandImg.src = "image008.jpg";
+  imgText.innerHTML = "";
+  expandImg.parentElement.style.display = "block";
+}
+    function myFunction2(imgs) {
+  var expandImg = document.getElementById("expandedImg2");
+  var imgText = document.getElementById("imgtext2");
+  expandImg.src = imgs.src;
+  imgText.innerHTML = imgs.alt;
+  expandImg.parentElement.style.display = "block";
+}
+function openPage(pageName,elmnt,color) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].style.backgroundColor = "";
+  }
+  document.getElementById(pageName).style.display = "block";
+  elmnt.style.backgroundColor = color;
+}
+
+// Get the element with id="defaultOpen" and click on it
+document.getElementById("defaultOpen").click();
+</script>
+   
+</body>
+</html> 
