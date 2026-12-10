@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const s = params.get("s") || "maths";
+    const n = params.get("n") || "1";
+    window.location.replace("https://merit30.com/be/" + s + ".pdf#page=" + n);
+  </script>
+</head>
+<body>Redirecting...</body>
+</html>
